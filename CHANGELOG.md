@@ -2,6 +2,11 @@
 
 All notable changes to the Crosshairs addon are documented in this file.
 
+## [Unreleased]
+
+### Changed
+- Supports World of Warcraft 12.1.7: the TOC Interface is now 120107 for retail, alongside 16001 for World of Warcraft: Forever.
+
 ## [1.7.0] - 2026-11-21
 
 ### Added
